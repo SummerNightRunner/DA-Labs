@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/summernightrunner/Developer/DA-Labs/Lab2_2/numbergame'
+relocations:     []
+...
